@@ -1,3 +1,5 @@
 {
-  "request": "• You are trusting the segfgfgfgfgrver operator. The server is run by an unknown volunteer. They can see your IP traffic and the domains you connect to. They cannot read the contents of HTTPS pages, but HTTP websites are exposed to them.• The server certificate is not verified by default. This weakens protection against server spoofing. The login credentials are public anyway (vpn/vpn).• Servers can be unstable. They often becomailable, so the app checks their status and automatically switches servers.."
+  "title": "Информация",
+  "message": "Ассаляму алейкум! В этом разделе будут публиковаться важные новости о приложении: информация о будущих обновлениях, новых функциях, исправлениях и других изменениях. Заглядывайте сюда, чтобы быть в курсе последних новостей.",
+  "new_message_hint": "Если на значке конверта мигает красная точка, значит, появилось новое сообщение. Откройте конверт, чтобы прочитать его."
 }
