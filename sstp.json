@@ -6,9 +6,9 @@
   "downloadUrl": "https://github.com/chechnya360-eng/OpenVPN/raw/refs/heads/main/X-95v3.apk",
   "forceUpdate": true,
   "showLimit": 0,
-  "color_backround": "#808080",
+  "color_backround": "#ffffff",
   "color_title": "#ff0000",
-  "color_description": "#ffffff",
+  "color_description": "#000000",
   "color_accent": "#006400",
   "imit": 0,
   "id": "88CAA3034C07DDAC, F919C119684E8C25:2026-12-31"
